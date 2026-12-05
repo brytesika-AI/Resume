@@ -79,14 +79,14 @@ export interface CVData {
 export const cvData: CVData = {
   personalInfo: {
     name: "Bright C. Sikazwe",
-    title: "Fractional Head of Data & AI | Growth Analytics · AI Agents · Data Platforms",
+    title: "Fractional Head of Data & AI | AI Agents · Data Platforms · Growth & Telemetry Analytics",
     subtitle: "Founder & Principal, brytesika-AI  •  Acting Principal Engineer, MultiChoice Group (a Canal+ company)",
     location: "Johannesburg, South Africa",
     email: "Bryte.sika@gmail.com",
     linkedin: "https://www.linkedin.com/in/brytesika/",
     github: "https://github.com/brytesika-AI",
     credly: "https://www.credly.com/users/bright-sikazwe",
-    summary: "I help growing businesses stop arguing about their numbers and start acting on them — and I leave behind working systems, not slide decks. I join remotely, find where the data and the decisions are out of step, and ship working systems within weeks: a tested data warehouse, direct marketing feeds, machine-learning models in production, and executive reports leaders actually use to decide spend, pricing and retention. I deliver as one senior person directing a small team of AI agents under strict guardrails — read-only by default, cost-capped, additive changes only, human approval before anything reaches people — so clients get a consulting team's output at a contractor's cost, with an audit trail. Seventeen years in data and AI, eleven of them leading platforms for a ~20M-subscriber, 46-market business at MultiChoice Group (a Canal+ company). Based in Johannesburg, working remotely with clients in the US, UK, Europe and the Middle East: full overlap with UK and EU hours, and mornings for US East."
+    summary: "I help growing businesses stop arguing about their numbers and start acting on them — and I leave behind working systems, not slide decks. I join remotely, find where the data and the decisions are out of step, and ship working systems within weeks: a tested data warehouse, direct marketing feeds, machine-learning models in production, and executive reports leaders actually use to decide spend, pricing and retention. I deliver as one senior person directing a small team of AI agents under strict guardrails — read-only by default, cost-capped, additive changes only, human approval before anything reaches people — so clients get a consulting team's output at a contractor's cost, with an audit trail. Seventeen years in data and AI, eleven of them leading platforms for a ~20M-subscriber, 46-market business at MultiChoice Group (a Canal+ company). Google Cloud Professional Data Engineer and AWS Certified AI Business Strategist; in Google's Professional Agentic AI Architect programme from December 2026. Based in Johannesburg, working remotely with clients in the US, UK, Europe and the Middle East: full overlap with UK and EU hours, and mornings for US East. Available for fixed-scope projects and fractional leadership from 2 days a month."
   },
   consulting: {
     practice: "brytesika-AI — independent data & AI consultancy",
@@ -119,6 +119,16 @@ export const cvData: CVData = {
         deliverables: "Raw → clean → business-ready layers, calculated fields defined once, a documentation and naming standard agents can rely on, freshness and discrepancy checks, and a side-by-side migration plan."
       },
       {
+        name: "Regulated Onboarding & KYC Platforms (6–10 weeks)",
+        outcome: "Secure identity checks, approvals and e-signing without email attachments.",
+        deliverables: "Zero-trust portal on Google Cloud: document checks and malware scanning, role-based compliance approval, e-signing, audit log and UK GDPR retention, all in Terraform with automated tests."
+      },
+      {
+        name: "Telemetry & Operations Intelligence (4–8 weeks)",
+        outcome: "Device, network and contact-centre data joined up, so you see a problem before customers call.",
+        deliverables: "One model joining device or IoT telemetry, logs, contact-centre data and customer records; root-cause and fault-isolation analytics; error-code, signal-loss and device-health monitoring; executive operations reporting for weekly reviews. Built from 11 years running this for a 14M-device, 46-market fleet."
+      },
+      {
         name: "Fractional Head of Data (ongoing)",
         outcome: "2–3 days a month senior data & AI leadership.",
         deliverables: "Roadmap, executive reporting, agency oversight, data governance and hiring support."
@@ -136,9 +146,14 @@ export const cvData: CVData = {
         result: "Rebuilt BigQuery warehouse alongside production: £23.9m revenue, 1.38m orders, 81.7k subscriptions; a 49-test nightly quality gate matching source to the penny. Direct Meta, Klaviyo, Google Ads and GA4 feeds on Cloud Run at no tool cost. Channel rules engine corrected 30% of buyers' channels (34% → 2.7% organic; recovered 10,400 email buyers). Calibrated churn model sizing ~£49k/mo likely to lapse; forecast at 16.5% error. Sized ~£56k/mo in failed payments; VAT-correct CAC; seven executive reports. Since then: 33 overlapping reporting objects consolidated to 14 with 217 legacy metrics mapped and none lost; revenue with a known marketing channel lifted from 0.9% to about 22%; a regulated prize-claim portal built on Google Cloud in place of an agency proposal; the whole warehouse runs for under £1 a month in queries."
       },
       {
+        client: "UK prize-promotion business — winner verification & prize claim portal",
+        context: "High-value prizes need identity documents, compliance (UK GDPR, AML/MLRO) and signed acceptance within tight windows; email-based handling risked data leaks, delays and gaps in the audit trail.",
+        result: "Delivered a zero-trust portal on Google Cloud (europe-west2): five-step winner journey with embedded signing; staff portal behind Identity-Aware Proxy with role-based MLRO controls and 24-hour document grants; uploads checked by content and scanned by ClamAV before reaching encrypted storage; immutable audit log and GDPR retention; built in Terraform and covered by 29 test suites (344 tests)."
+      },
+      {
         client: "MultiChoice Group (a Canal+ company) — enterprise data & AI leadership",
         context: "Enterprise data & AI leadership for a ~20M-subscriber, 46-market business running a 14-million-device transformation programme.",
-        result: "Led the Technical Calls Intelligence Platform (140,798 calls, 12 value streams, migrated from Microsoft Fabric to AWS, live) and five-agent incident-triage pipeline. Guided fix for ~1.4M devices; cut security exposure from 52% to under 1%."
+        result: "Led the Technical Calls Intelligence Platform (140,798 calls, 12 value streams, migrated from Microsoft Fabric to AWS, live) and five-agent incident-triage pipeline. Guided fix for ~1.4M devices; cut security exposure from 52% to under 1%. Built the executive operations reporting VP-level reviews run on (E16 and E36 error trends, signal-loss events, decoder performance, customer impact by region) and one framework joining call-centre data, device telemetry, engineering logs and customer behaviour, so issues are found before customers call."
       }
     ],
     engagementModels: [
@@ -147,6 +162,8 @@ export const cvData: CVData = {
       "Retention & Churn Model (3–4 weeks) — calibrated ML scoring, value at risk, payment levers.",
       "AI Agents for Operations (4–8 weeks) — monitoring, triage, classification with human-in-the-loop guardrails.",
       "BigQuery for AI Agents (2–3 weeks) — layered model, documentation standard, quality checks and migration plan so agents pick the right table.",
+      "Regulated Onboarding & KYC Platforms (6–10 weeks) — zero-trust document collection, malware scanning, MLRO approval, e-signing and audit trail on Google Cloud.",
+      "Telemetry & Operations Intelligence (4–8 weeks): device, log and contact-centre data joined up for root cause, device health and executive operations reporting.",
       "Fractional Head of Data (ongoing) — 2–3 days a month roadmap, reporting, governance & hiring.",
       "Data & AI Health Check (1 week) — fixed-price diagnostic on trust, fixes, builds and costs."
     ],
@@ -160,7 +177,7 @@ export const cvData: CVData = {
     "Business Value Realisation — AI and analytics delivering measurable outcomes (a 52%→<1% risk reduction, segmentation driving marketing addressability across ~5.5M customers, VAT-correct CAC/ROAS reshaping spend decisions); value tracking and benefits reporting built in.",
     "Capability Enablement & Industrialisation — define data/AI architecture, platform standards, governance and lifecycle management; secure, reliable, cost-effective solutions (pennies-a-day builds, 97%+ query-cost reductions).",
     "AI & Data Governance (ethics, risk, privacy) — authored an enterprise responsible-AI standard (Build→Secure→Evaluate→Ship); data-quality registers with sign-off; PII protection, least-privilege IAM; doctoral specialism in ethical and responsible AI.",
-    "Workforce Enablement & Stakeholder Partnership — build data/AI literacy and standards consumed by teams of engineers; mentor analysts and engineers; partner directly with CEOs, senior VPs and business leaders on commercial value."
+    "Workforce Enablement & Stakeholder Partnership — build data/AI literacy and standards consumed by teams of engineers; mentor analysts and engineers, Monash University IT students (2026 Alumni to Student Mentoring Program) and fellow candidates in Google Cloud's Professional Cloud Architect certification cohort; partner directly with CEOs, senior VPs and business leaders on commercial value."
   ],
   projects: [
     {
@@ -182,6 +199,25 @@ export const cvData: CVData = {
         "Consolidated 33 overlapping reporting objects into 14 (6 dimensions, 5 facts) with 217 legacy metrics mapped and none lost; nine scheduled queries replaced by one orchestrated nightly build.",
         "Lifted revenue with a known marketing channel from 0.9% to about 22% by matching GA4 user IDs to customer IDs; whole warehouse runs for under £1 a month in queries.",
         "Wrote the team-wide AI assistant prompt that routes every question to verified tables with freshness checks, cost limits and caveats."
+      ]
+    },
+    {
+      id: "prize-claim-portal",
+      title: "Winner Verification & Prize Claim Portal | Regulated KYC on Google Cloud",
+      description: "Zero-trust portal for a UK prize-promotion business: a guided five-step winner journey (identity details, document upload, MLRO KYC review, handover scheduling, embedded contract signing) and a separate staff compliance portal, on Google Cloud (europe-west2).",
+      liveUrl: "#",
+      github: "https://github.com/brytesika-AI",
+      sector: "Growth & Commerce",
+      techStack: ["TypeScript", "React", "Fastify", "Cloud Run", "Terraform", "Identity-Aware Proxy", "ClamAV", "Secret Manager", "Playwright"],
+      status: "Client engagement",
+      client: "UK prize-promotion business (anonymised)",
+      period: "Oct 2026 – present",
+      outcomes: [
+        "Every uploaded identity document is checked by file content, held in a quarantine bucket, scanned by an event-driven ClamAV service and only then moved to an encrypted clean bucket.",
+        "Staff portal behind Identity-Aware Proxy with verified tokens, role-based access separating staff from MLRO/compliance officers, 24-hour document access grants and an immutable audit log of every view, download and approval.",
+        "Embedded e-signing with verified webhooks, automatic signature clearing if a winner switches prize option, and PDF archival to Cloud Storage.",
+        "Provisioned entirely in Terraform: pinned containers, least-privilege service accounts with no long-lived keys, Secret Manager, secret-leak and dependency scanning, audit-log alerting, UK GDPR retention scheduling and incident runbooks.",
+        "29 automated test suites (344 unit, access-control, security and end-to-end browser tests)."
       ]
     },
     {
@@ -287,6 +323,141 @@ export const cvData: CVData = {
         "Core telemetry pipelines processing signals from 14M connected devices and 20M subscribers across 46 markets.",
         "Multi-cloud enterprise data platform integrating BigQuery, Microsoft Fabric, Databricks, and dbt.",
         "Re-engineered server-side log filtering and parallel ingestion, drastically reducing compute runtime and cloud spend."
+      ]
+    },
+    {
+      id: "firmware-no-go",
+      title: "Firmware Release Governance — 4.5M Devices",
+      description: "Real-time log ingestion and exception monitoring across 27M+ endpoints during a firmware trial; the evidence led to a data-driven No-Go on one build and governed the safe shipment of 4.5M devices.",
+      liveUrl: "#",
+      github: "https://github.com/brytesika-AI",
+      sector: "Telco & IoT",
+      techStack: ["Log Ingestion", "Exception Monitoring", "Azure Blob", "Python", "Power BI"],
+      status: "Delivered",
+      client: "MultiChoice Group",
+      period: "2025 – 2026",
+      outcomes: [
+        "Detected kernel-level failures across 27M+ endpoints during the Home Ultra VIP firmware trial.",
+        "Evidence supported a data-driven No-Go on Firmware Build B15.2.",
+        "Governed the safe shipment of 4.5M devices, enabling ~R710M in projected technology cost savings."
+      ]
+    },
+    {
+      id: "explora-rca",
+      title: "Explora 3B Reboot-Loop Forensic Root Cause",
+      description: "Fleet-wide forensic analysis of a decoder reboot loop affecting ~80% of a cohort: ~72K lines of raw device logs traced to three reinforcing causes and a prioritised fix plan.",
+      liveUrl: "#",
+      github: "https://github.com/brytesika-AI",
+      sector: "Telco & IoT",
+      techStack: ["Python", "Log Forensics", "Azure Blob SDK", "Telemetry Analytics"],
+      status: "Delivered",
+      client: "MultiChoice Group",
+      period: "2026",
+      outcomes: [
+        "Parsed ~72,000 lines of raw Irdeto IMW logs and a 674-row telemetry export.",
+        "Isolated tuner error spikes (~1,800× the median), an OTA scheduler computing against the 1970 Unix epoch, and a synchronised fleet spike from 58% to 80%.",
+        "Delivered a six-item P1/P2 remediation plan to engineering."
+      ]
+    },
+    {
+      id: "contact-centre-surge",
+      title: "Contact-Centre Surge Root Cause — 94,490 Contacts",
+      description: "A 12-category AI taxonomy classified a contact-centre surge after a security software rollout and tied it to accounts and smartcards so operations could act.",
+      liveUrl: "#",
+      github: "https://github.com/brytesika-AI",
+      sector: "Telco & IoT",
+      techStack: ["LLM Classification", "MECE Taxonomy", "Python", "Power BI"],
+      status: "Delivered",
+      client: "MultiChoice Group",
+      period: "Sept 2026",
+      outcomes: [
+        "Classified 94,490 contacts into a 12-category taxonomy.",
+        "Resolved 89.8% of contacts to account level, linking calls to specific entitlement issues.",
+        "Gave Platform Operations & Broadcast leadership the root cause."
+      ]
+    },
+    {
+      id: "genai-call-ensemble",
+      title: "GenAI Call-Centre Classification Ensemble",
+      description: "Production ensemble of Gemini 2.5 Flash and Qwen2.5-7B classifying 10K+ daily call-centre interactions against the Customer, Hardware, Account, Programming framework.",
+      liveUrl: "#",
+      github: "https://github.com/brytesika-AI",
+      sector: "Telco & IoT",
+      techStack: ["Gemini 2.5 Flash", "Qwen2.5-7B", "JSON Schema Guards", "Python"],
+      status: "Live in production",
+      client: "MultiChoice Group",
+      period: "2025 – 2026",
+      outcomes: [
+        "Processes 10K+ call-centre interactions a day.",
+        "~92% error reduction.",
+        "Alongside it: a real-time churn-intelligence pipeline on Databricks turning voice logs into churn-risk and CSAT metrics."
+      ]
+    },
+    {
+      id: "addressable-tv-video-ai",
+      title: "Addressable TV Advert Detection — Multimodal AI",
+      description: "Multimodal video pipeline that detects adverts automatically for the Addressable TV field trial, with schema checks on every model output.",
+      liveUrl: "#",
+      github: "https://github.com/brytesika-AI",
+      sector: "Telco & IoT",
+      techStack: ["Gemini 2.5 Flash", "Azure ML", "Azure Blob", "JSON Schema Guards"],
+      status: "Delivered",
+      client: "MultiChoice Group",
+      period: "2025 – 2026",
+      outcomes: [
+        "Automated advert detection in broadcast video for the Addressable TV trial.",
+        "JSON-schema guards on every model response before results are used."
+      ]
+    },
+    {
+      id: "dstv-stream-growth",
+      title: "DStv Stream Growth Case — 12.89M Devices",
+      description: "Executive growth analysis built programmatically from ~12.89M active devices, correcting a material error in the opportunity size.",
+      liveUrl: "#",
+      github: "https://github.com/brytesika-AI",
+      sector: "Telco & IoT",
+      techStack: ["Python", "Databricks", "Executive Reporting"],
+      status: "Delivered",
+      client: "MultiChoice Group",
+      period: "2026",
+      outcomes: [
+        "Reframed DStv Stream as a ~9× growth opportunity from ~12.89M active devices.",
+        "Caught and corrected a material 17× figure to ~9×.",
+        "13-slide executive report generated from code, so it can be refreshed."
+      ]
+    },
+    {
+      id: "tech-debt-transformation",
+      title: "Engineering Technical-Debt Programme",
+      description: "Quantified the engineering backlog so leadership could fund the fixes that block launches.",
+      liveUrl: "#",
+      github: "https://github.com/brytesika-AI",
+      sector: "Telco & IoT",
+      techStack: ["Power BI", "Backlog Analytics", "Executive Dashboards"],
+      status: "Delivered",
+      client: "MultiChoice Group",
+      period: "2025 – 2026",
+      outcomes: [
+        "Quantified 2,400+ issues: 58% unresolved for over a year, ~700 launch-critical.",
+        "Backlog categorisation dashboards in Power BI.",
+        "Secured executive sponsorship for the remediation programme."
+      ]
+    },
+    {
+      id: "kpi-data-contracts",
+      title: "Enterprise KPI Definitions & Data Contracts",
+      description: "One set of KPI definitions and data contracts for cross-platform reporting, plus a live synergy dashboard for the MultiChoice–Canal+ integration.",
+      liveUrl: "#",
+      github: "https://github.com/brytesika-AI",
+      sector: "Telco & IoT",
+      techStack: ["Databricks", "Amplitude", "Power BI", "Data Contracts"],
+      status: "Delivered",
+      client: "MultiChoice Group",
+      period: "2025 – 2026",
+      outcomes: [
+        "Data contracts with T+1 delivery and ≥99% completeness checks across Databricks and Amplitude.",
+        "Real-time PMO synergy dashboard for the MultiChoice–Canal+ integration.",
+        "~ZAR30M a year saved through a data-archive lifecycle on AWS S3 and Azure Data Lake."
       ]
     },
     {
@@ -547,6 +718,7 @@ export const cvData: CVData = {
         "**[RAFFLE HOUSE]** Rebuilt the BigQuery warehouse alongside production: £23.9m all-time revenue, 1.38m orders, 81.7k subscriptions; a 49-test quality gate every morning matching source to the penny. Direct Meta, Klaviyo, Google Ads and GA4 feeds on Cloud Run with secrets in Secret Manager at no tool cost.",
         "**[MARKETING TRUTH]** Channel rules engine corrected 30% of buyers' channels: GA4 showed organic social at 34% of buyers; true figure was 2.7%. Recovered 10,400 email buyers filed as 'Unassigned'.",
         "**[MACHINE LEARNING]** Calibrated churn model (2.9× lift in riskiest 10%; held up on unseen month) sizing ~£49k a month likely to lapse; caught raw probabilities overstated more than four times. New-customer forecast back-tested at 16.5% error against 24% for baseline.",
+        "**[REGULATED PLATFORMS]** Designed and delivered a zero-trust winner-verification and prize-claim portal for a UK prize-promotion client on Google Cloud (TypeScript, React, Fastify, Terraform, Cloud Run): Identity-Aware Proxy with role-based MLRO controls, ClamAV malware scanning, embedded e-signing, immutable audit log; 29 test suites, 344 tests.",
         "**[COMMERCIAL IMPACT]** Sized ~£56k a month in failed or unapproved payments; made paid efficiency VAT-correct; seven executive reports with scenario planner for price, retention and spend running for pennies a day."
       ]
     },
@@ -560,6 +732,9 @@ export const cvData: CVData = {
         "**[EXECUTIVE ANALYTICS]** Designed and operate the executive analytics platform (Azure Data Lake → Fabric → Power BI, Databricks) steering a 14-million-device transformation programme across 46 markets — the daily insight update is the single source of truth senior VP leadership uses to steer remediation.",
         "**[PRODUCTION AI]** Designed and operate a five-agent classification pipeline that triages priority incidents automatically, governed under a written lifecycle; plus a 12-category MECE AI taxonomy that isolated a contact-centre surge's root cause across 94,490 contacts (89.8% resolved to account level).",
         "**[GOVERNANCE]** Authored the Build→Secure→Evaluate→Ship responsible-AI standard applied across all AI and data work; ran a portfolio-wide audit surfacing and remediating four critical findings.",
+        "**[OPERATIONS INSIGHTS]** Established the executive operations reporting VP-level reviews run on: E16 entitlement-error analysis, E36 monitoring, signal-loss events, decoder performance, customer-impact assessments and regional trends, moving interventions from anecdote to evidence-based prioritisation.",
+        "**[ROOT-CAUSE ANALYTICS]** One framework joining call-centre data, device telemetry, engineering logs and customer behaviour, so a spike in calls traces to the device fault, region and segment behind it; replaced manual investigation and enabled detection before customers call.",
+        "**[ARCHITECTURE]** Led design and evaluation of the future-state data and AI architecture across Microsoft Fabric, Azure AI, AWS (S3, Glue, Athena, Bedrock) and Power BI, with a cloud-native roadmap for enterprise AI adoption.",
         "Selected for the **MultiChoice Executive Head Training Program** (April 2024).",
         "**[ARTIFICIAL INTELLIGENCE]** Architected and deployed a production GenAI ensemble (Gemini 2.5 Flash + Qwen2.5-7B) processing 10K+ daily call-centre interactions aligned to the Customer, Hardware, Account, Programming (CHAP) framework, achieving a ~92% error reduction.",
         "**[ARTIFICIAL INTELLIGENCE]** Built a real-time AI churn-intelligence pipeline on Databricks converting voice logs into Churn Risk and CSAT metrics, enabling proactive churn intervention and revenue protection.",
@@ -675,7 +850,7 @@ export const cvData: CVData = {
         "Microsoft Certified Power BI Data Analyst Associate (PL-300)",
         "Oracle Cloud Infrastructure Generative AI Professional",
         "Anthropic — Claude API, MCP, Agent Skills",
-        "In progress: GCP Professional Cloud Architect; AWS Data Engineer; AWS Generative AI Developer Professional"
+        "In progress: Google Professional Agentic AI Architect (from Dec 2026); GCP Professional Cloud Architect; AWS Data Engineer; AWS Generative AI Developer Professional"
       ]
     },
     {
@@ -708,6 +883,7 @@ export const cvData: CVData = {
     {
       category: "In Progress",
       items: [
+        "Google Professional Agentic AI Architect (programme from 1 Dec 2026)",
         "Google Cloud Professional Cloud Architect",
         "AWS Data Engineer Associate",
         "AWS Generative AI Developer Professional",
@@ -766,7 +942,7 @@ export const cvData: CVData = {
   hobbies: [
     "Reading academic literature in AI safety, multi-agent frameworks, evolutionary economics, and strategic resilience — directly informs my PhD research at UJ.",
     "Tinkering with serverless edge runtimes, custom embedding vector pipelines, local LLMs (Ollama), and home-automation IoT.",
-    "Mentoring data scientists and engineering students through African AI hackathons and capability-building programmes.",
+    "Mentoring: Monash University IT students through the 2026 Alumni to Student Mentoring Program; peer support in Google Cloud's Professional Cloud Architect certification cohort; data scientists and engineering students through African AI hackathons and capability-building programmes.",
     "Exploring high-altitude hiking, distance running, and authoring emerging-tech articles and digital business case studies."
   ],
   linkedinPosts: [
